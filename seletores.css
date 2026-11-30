@@ -1,0 +1,17 @@
+* {
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 24px;
+    background-color: #f8facf;
+    line-height: 1.5;
+}
+
+p {
+    color: #334155;
+}
+
+h1, h2, h3 {
+    color: #164e63;
+}
