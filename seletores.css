@@ -107,18 +107,22 @@ input:checked + span {
   color: #1d4ed8;
 }
 
+/* deixando todos os parágrafos dentro de .detalhes em itálico */
 .detalhes p {
     font-style: italic;
 }
 
+/* deixando o último elemento da lista sublinhado */
 .materiais:last-child {
     text-decoration: underline;
 }
 
+/* deixando os elementos com classe .atividade que não têm classe .destaque com borda tracejada */
 .atividade:not(.destaque) {
     border-style: dashed;
 }
 
-input[type="text", type="email"] {
+/* aplicando font-size aos inputs de tipo text e email */
+input[type="text"], input[type="email"] {
     font-size: 16px;
 }
