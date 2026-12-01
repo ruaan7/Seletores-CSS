@@ -20,4 +20,7 @@
   Um elemento span que é irmão imediato de input e contém :checked.
 
 5. Por que o aviso continua azul mesmo se uma regra .recado com outra cor for movida para o final?
+
+   Quando 2 regras têm mesma origem, importância e especificidade,
+   a última ação no código vence apenas se todas as declarações anteriores empatarem.
    
