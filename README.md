@@ -7,8 +7,7 @@
 
 2. Por que .atividade p alcança nove elementos e .atividade > p alcança seis?
    
-  Pois ".atividade p" representa descendência, ou seja, seleciona todos os 
-  <p> dentro de .atividade, diferente de ".atividade > p" que seleciona apenas filhos diretos de .atividade.
+  Pois ".atividade p" representa descendência, ou seja, seleciona todos os p dentro de .atividade, diferente de ".atividade > p" que seleciona apenas filhos diretos de .atividade.
 
 3. Qual a diferença entre + e ~? O que os elementos precisam ter em comum?
    
